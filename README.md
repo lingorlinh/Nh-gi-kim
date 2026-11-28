@@ -1,4 +1,4 @@
 
-https://github.com/lingorlinh/Nh-gi-kim/releases/download/3.6.7/nhagiakim.mp4
+https://lingorlinh.github.io/Nh-gi-kim/
 
 by nguyenailinh
